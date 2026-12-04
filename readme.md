@@ -1,3 +1,4 @@
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 mDMEaYI4phYJKwYBBAHaRw8BAQdAjInaqah5J4h2UjExWvVA2qzgxXOdk8WQRsHi
 GPJ06re0FGtvbWkgPGtvbWlAbnhrby5uZXQ+iJMEExYKADsWIQTVRTc69piAMW6+
@@ -10,3 +11,4 @@ AQDgdQrP6YaaexRFyiOsqWimMDuBGcm/svtpR3qn3a4aEgD+LA5GAiX+dzCgbuP9
 KDcn3tc8D2p/f2nVFmvUb4igMAM=
 =ceb7
 -----END PGP PUBLIC KEY BLOCK-----
+```
